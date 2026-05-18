@@ -8,7 +8,7 @@ plugins {
 android {
     namespace = "com.example.rohmi_app"
     compileSdk = flutter.compileSdkVersion
-    ndkVersion = flutter.ndkVersion
+    ndkVersion = "27.0.12077973" // AJOUTE CETTE LIGNE ICI
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -24,7 +24,7 @@ android {
         applicationId = "com.example.rohmi_app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdkVersion(23) // Très important pour flutter_blue_plus
+        minSdk = 23 // <--- Vérifie que c'est bien 23
         targetSdkVersion(35) // Pour Android 15
         versionCode = flutter.versionCode
         versionName = flutter.versionName
